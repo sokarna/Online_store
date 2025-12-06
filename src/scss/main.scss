@@ -1,0 +1,12 @@
+@use "variables";
+@use "nav";
+@use "product";
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+.hero-section {
+  position: relative;
+  text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.7);
+}
